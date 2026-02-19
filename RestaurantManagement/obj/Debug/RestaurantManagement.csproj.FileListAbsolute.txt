@@ -1,0 +1,12 @@
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.AssemblyReference.cache
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Form1.resources
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Form2.resources
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Form3.resources
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.Properties.Resources.resources
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.GenerateResource.cache
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.csproj.CoreCompileInputs.cache
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe.config
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.exe
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\bin\Debug\RestaurantManagement.pdb
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.exe
+D:\C# final\Project\RestaurantManagement\RestaurantManagement\obj\Debug\RestaurantManagement.pdb
